@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+
+# Env files
+.env
+
+# Local database
+sqlite.db
+*.sqlite3
+
+# Celery
+celerybeat-schedule*
+
+# Test / lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+coverage*.xml
+
+# IDE
+.vscode/
+.idea/
